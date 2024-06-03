@@ -1,0 +1,76 @@
+__NOTOC__
+=Giới thiệu=
+MakerLab Wiki là trang thông tin về các dự án và sản phẩm được thực hiện tại [https://www.makerlab.vn/about-us/ '''MakerLab,''' một ''Không Gian Sáng Chế (Makerspace*)''] được thiết lập với mục tiêu thúc đẩy phong trào ''Văn Hóa Sáng Chế (Maker Culture**)'' trong cộng đồng, lĩnh vực chuyên môn của MakerLab là nghiên cứu và sản xuất các sản phẩm phần cứng: Điện tử, Robot, AI, IoT,...
+
+(*) ''Không Gian Sáng Chế (MakerSpace) được định nghĩa là nơi những người có chung sở thích, đặc biệt là về máy tính hoặc công nghệ, có thể tập hợp lại để làm việc trong các dự án đồng thời chia sẻ ý tưởng, thiết bị và kiến thức với nhau (theo Oxford Language).''
+
+(**) ''Văn Hoá Sáng Chế (Maker Culture) là việc say mê sáng chế ra các thiết bị mới cũng như mày mò làm chủ, cải tiến, chỉnh sửa các thiết bị hiện có (theo Wikipedia).''
+=Các dự án tiêu biểu=
+{| class="wikitable"
+|+
+!'''Tên dự án'''
+!'''Mô tả'''
+|-
+|'''[[Vietduino]]'''
+|'''Vietduino''' là dự án tạo ra các mạch vi điều khiển tương thích quy chuẩn phần cứng của Arduino với nhiều cải tiến và ưu điểm vượt trội.
+|-
+|'''[[MakerEdu]]'''
+|'''MakerEdu''' là dự án nghiên cứu và phát triển '''các sản phẩm phần cứng điện tử, robot dùng trong giáo dục với khả năng sử dụng dễ dàng, an toàn và tương thích với nhiều nền tảng phần cứng khác nhau (Arduino, Micro:bit,....) giúp phát triển sự sáng tạo và khả năng tư duy logic.'''
+|-
+|'''[[Mtiny]]'''
+|'''''Mtiny''''' là viết tắt của '''''Maker Tiny''''' là dự án tạo ra các mạch vi điều khiển với thiết kế nhỏ gọn sử dụng chuẩn chân cắm DIP 2.54mm, các mạch '''''Mtiny''''' cùng sử dụng chung mạch nạp chương trình và giao tiếp máy tính '''''Mtiny Programmer''''' với chuẩn kết nối '''''Mtiny Socket'''''.
+|}
+=Các sản phẩm =
+=='''[[Vietduino]]'''==
+{{Vietduino}}
+
+=='''[[MakerEdu]]'''==
+
+=== '''[[MakerEdu Board]]''' ===
+{{MakerEdu_Board}}
+
+=== '''[[MakerEdu Shield]]''' ===
+{{MakerEdu_Shield}}
+
+=== '''[[MakerEdu Sensor]]''' ===
+{{MakerEdu_Sensor}}
+
+=== '''[[MakerEdu Module]]''' ===
+{{MakerEdu_Module}}
+
+=='''[[Mtiny]]'''==
+{{Mtiny}}
+
+= Hướng dẫn sử dụng =
+
+== '''[[Hướng dẫn sử dụng phần mềm Arduino với các mạch Vietduino + MakerEdu Shield for Vietduino]]''' ==
+{{arduinomakeredu}}
+
+=== [[Bộ MakerEdu Starter Kit for Arduino]] ===
+=== [[Bộ 4WD Smart Robot Car Kit for Arduino]] ===
+
+== '''[[Hướng dẫn sử dụng phần mềm mBlock với mạch MakerEdu Creator]]''' ==
+{{tongquanmblock}}
+
+=== [[Bộ MakerEdu Creator Kit for mBlock]] ===
+
+== '''[[Hướng dẫn sử dụng phần mềm MakeCode với mạch Micro:bit + MakerEdu Shield for Micro:bit]]''' ==
+{{Tongquanmakecode}}
+
+{| border="0" cellpadding="10" width="100%"
+|-
+| width="32%" valign="top" align="left" |
+=== [[Bộ Micro:bit V2 Go with Clips]] ===
+=== [[Bộ Wrover Robot Kit for Micro:bit]] ===
+| width="32%" valign="top" align="left" |
+=== [[Bộ Smart Garden Kit for Micro:bit]] ===
+=== [[Bộ Smart Home Kit for Micro:bit]] ===
+|}
+
+= [[Robotics Game]] =
+{{roboticsgame}}
+
+= Liên hệ =
+Các bạn có thể liên hệ với MakerLab.vn qua  Facebook [https://www.facebook.com/makerlabvn "MakerLab.vn - Không Gian Sáng Chế"] hoặc Nhóm [https://www.facebook.com/groups/makervn/ "Cộng đồng Maker Vietnam"].
+
+'''Email:''' [mailto:contact.makerlabvn@gmail.com contact.makerlabvn@gmail.com]
